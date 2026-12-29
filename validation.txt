@@ -1,0 +1,26 @@
+noruas       22 pieces   [3764 2030] -> [6764 3926]   [1.797 1.934]
+  Without effects and optional pieces [3748 2022] -> [6748 3918], max new UV stretch 2.97
+catapult     57 pieces   [5360 4000] -> [9840 6624]   [1.836 1.656]
+  Without effects and optional pieces [5360 4000] -> [9840 6624], max new UV stretch 4.42
+Bantha       30 pieces   [10550  8688] -> [16930 12736]   [1.605 1.466]
+  Without effects and optional pieces [6926 4848] -> [13306  8896], max new UV stretch 5.16
+dante        36 pieces   [2740 2107] -> [5404 3883]   [1.972 1.843]
+  Without effects and optional pieces [2698 2093] -> [5362 3869], max new UV stretch 3.21
+Detriment    59 pieces   [13815 10012] -> [23359 16640]   [1.691 1.662]
+  Without effects and optional pieces [12951  9460] -> [22495 16088], max new UV stretch 4.81
+funnelweb    38 pieces   [9924 9813] -> [17610 15409]   [1.774 1.57 ]
+  Without effects and optional pieces [9098 8969] -> [16784 14565], max new UV stretch 3.93
+scorpion     42 pieces   [2736 1653] -> [5240 3077]   [1.915 1.861]
+  Without effects and optional pieces [2736 1653] -> [5240 3077], max new UV stretch 4.46
+noruas 36 solids, 0 detached
+catapult 82 solids, 0 detached
+Bantha 88 solids, 0 detached
+dante 36 solids, 0 detached
+Detriment 135 solids, 0 detached
+funnelweb 83 solids, 0 detached
+scorpion 44 solids, 0 detached
+catapult 40 forward rays clear
+scorpion 7 forward rays clear
+dante 8 forward rays clear
+Detriment 11 forward rays clear
+AA roof clear at all 91 sampled elevations
