@@ -1,6 +1,6 @@
 # Minotaur in Zero-K
 
-[Pull request #6373](https://github.com/ZeroK-RTS/Zero-K/pull/6373) · [Original game files](https://github.com/cktang88/Zero-K/tree/49b9d2adf1f7aeb8c29401fd5837cd7ce5d60d95) · [Revised game files](https://github.com/cktang88/Zero-K/tree/25ad0ac24a0a5b815f683361ccc6ec615472d801)
+[Pull request #6373](https://github.com/ZeroK-RTS/Zero-K/pull/6373) · [Original game files](https://github.com/cktang88/Zero-K/tree/49b9d2adf1f7aeb8c29401fd5837cd7ce5d60d95) · [Revised game files](https://github.com/cktang88/Zero-K/tree/c0a5bc7f6a968966ea211d08c75ab7a08335cb68)
 
 **Original on the left, revised on the right.** The latest revision includes the mesh, a refreshed 512² diffuse atlas, a new 512² normal map and the unit definition that enables it. OpenAI Codex generated the geometry, UV edits, normal bake, Lua change, tests, capture automation and notes. OpenAI image generation revised the color atlas. Zero-K’s [AI policy](https://github.com/ZeroK-RTS/Zero-K/blob/master/ai_policy.md) prohibits generated media. This proposal requires an exception.
 
@@ -8,9 +8,21 @@
 
 Both runs use the same camera settings in local Zero-K skirmishes on Zion_v1 with Recoil 2026.11.08. The orbit covers 360° in 96 matched frames over 4.8 seconds. Capture helpers and gallery files are separate from the game changes.
 
+## Small silhouettes
+
+These thumbnails scale down the same game captures to show which details remain readable at about 100 pixels across.
+
+![Four small views per version](small.png)
+
+## Shape without textures
+
+These Blender renders use one plain material and the same lighting on both models. The game captures below use the actual game materials.
+
+![Original and revised mesh with no textures](clay.png)
+
 ## Gun mounts and front armor
 
-The wider turret keeps its cast housings. Short steel collars with hard edges seat each recoil tube. The muzzle openings, red optics and fender ribs have separate geometry.
+The new turret shell has a counterweight, recessed pivots, armored cheeks, a circular hatch and a raised sight. Short steel collars seat the recoil tubes. A sloped plate covers the nose between the fender ribs.
 
 ![Front view](front.png)
 
@@ -30,7 +42,7 @@ For this close-up only, a local test script holds one barrel at the 10-unit reco
 
 ## Rear deck
 
-The vent rails sit about 0.52 model units above the deck with both ends seated.
+The radiator sits in a lower bay between the two raised sections on each side. The rails rise 0.60 model units above the bay floor.
 
 ![Rear view](rear.png)
 
@@ -46,9 +58,9 @@ The vent rails sit about 0.52 model units above the deck with both ends seated.
 
 | Geometry | Original | Revised | Ratio |
 | --- | ---: | ---: | ---: |
-| Vertices | 1,453 | 2,845 | 1.96× |
-| Triangles | 1,224 | 2,364 | 1.93× |
-| Vertices with one track frame visible | 1,309 | 2,605 | 1.99× |
-| Triangles with one track frame visible | 1,104 | 2,184 | 1.98× |
+| Vertices | 1,453 | 2,836 | 1.95× |
+| Triangles | 1,224 | 2,250 | 1.84× |
+| Vertices with one track frame visible | 1,309 | 2,596 | 1.98× |
+| Triangles with one track frame visible | 1,104 | 2,070 | 1.88× |
 
 The model preserves all 22 piece names, hierarchy, offsets and texture paths. Tests check triangle winding, UV area, barrel travel and the original team-color mask across every mip level. The new BC1 normal map adds 174,904 bytes including the DDS header. The existing material atlas is unchanged. The revised mesh applies to all graphics presets. Frame rate has not been benchmarked.
